@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nomad — тату-студия в Астане, ул. Кордай 2</title>
+<meta name="description" content="Тату-студия Nomad в Астане: работы мастеров, запись в WhatsApp, адрес ул. Кордай 2.">
+<meta property="og:title" content="Nomad — тату-студия в Астане">
+<meta property="og:description" content="Работы мастеров студии, запись в WhatsApp, ул. Кордай 2.">
+<meta property="og:image" content="share.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@600;700;800&family=Fira+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0d0d;--bg2:#151515;--ink:#f3efe8;--muted:#a49f97;--line:#2c2c2c;--accent:#d6202c;--accent2:#ff4a55;--wrap:1120px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "Fira Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(var(--wrap),100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:"Fira Sans Extra Condensed",sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.01em;line-height:1;margin:0}
+.eyebrow{font:600 13px/1 "Fira Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--accent2);margin:0 0 14px}
+h2{font-size:clamp(38px,5.4vw,64px)}
+.lead{color:var(--muted);max-width:56ch;margin:16px 0 0}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font:600 16px/1 "Fira Sans",sans-serif;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn-red{background:var(--accent);color:#fff}
+.btn-red:hover{background:var(--accent2)}
+.btn-line{border-color:#5a5a5a;color:var(--ink);background:transparent}
+.btn-line:hover{border-color:var(--ink)}
+.btn:active{transform:scale(.98)}
+.zig{height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14'%3E%3Cpath d='M0 14 14 0 28 14z' fill='%23f3efe8'/%3E%3C/svg%3E") repeat-x bottom;opacity:.9}
+section{padding:96px 0}
+
+/* шапка */
+.top{position:sticky;top:0;z-index:300;background:rgba(13,13,13,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:68px}
+.logo{display:flex;align-items:center;text-decoration:none}
+.logo svg{height:30px;width:auto}
+.top nav{display:flex;gap:26px;margin-left:auto;font-size:15px}
+.top nav a{text-decoration:none;color:var(--muted);transition:color .2s}
+.top nav a:hover{color:var(--ink)}
+.top .btn{min-height:42px;padding:0 20px;font-size:15px}
+
+/* первый экран */
+.hero{padding:56px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(52px,8vw,104px)}
+.hero h1 em{font-style:normal;color:var(--accent2)}
+.hero p.lead{font-size:19px;color:#c9c4bb}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:34px 0 0;padding:22px 0 0;border-top:1px solid var(--line);list-style:none;font-size:14px;color:var(--muted)}
+.facts b{display:block;color:var(--ink);font:700 26px/1.1 "Fira Sans Extra Condensed",sans-serif;letter-spacing:.02em}
+.hero figure{margin:0;position:relative}
+.hero figure img{width:100%;height:auto;aspect-ratio:1200/751;object-fit:cover;border-radius:18px;border:1px solid var(--line)}
+.hero figcaption{font-size:13px;color:var(--muted);margin-top:10px}
+
+/* карусель */
+.works{background:var(--bg2);border-block:1px solid var(--line);overflow:hidden}
+.works .head{text-align:center;max-width:640px;margin:0 auto}
+.works .head .lead{margin-inline:auto}
+.cf-cap h3{text-transform:none;font-family:"Fira Sans Extra Condensed",sans-serif;font-weight:700;letter-spacing:.01em}
+.cf-cap h3 a{border-bottom:2px solid var(--accent);padding-bottom:2px}
+.cf-cap h3 a:hover{color:var(--accent2)}
+.cf-cap dd{text-align:right}
+.cf-card{box-shadow:0 18px 40px -16px rgba(0,0,0,.8);border:1px solid #2a2a2a}
+.cf-arrow{border:1px solid #3a3a3a}
+/* coverflow */
+.cf{position:relative;margin-top:24px;--cf-card:clamp(148px,22vw,260px)}
+.cf-frame{overflow:hidden;padding:40px 0;cursor:grab;touch-action:pan-y;outline:none}
+.cf-frame:active{cursor:grabbing}
+.cf-frame:focus-visible{box-shadow:inset 0 0 0 2px var(--accent)}
+.cf-track{position:relative;height:var(--cf-card);transform-style:preserve-3d;user-select:none;-webkit-user-select:none}
+.cf-card{position:absolute;left:50%;top:0;width:var(--cf-card);aspect-ratio:1;border-radius:16px;overflow:hidden;background:var(--line);will-change:transform}
+.cf-card img{width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+.cf-arrow{position:absolute;top:50%;z-index:200;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:color-mix(in srgb,var(--bg) 85%,transparent);color:var(--ink);display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(6px)}
+.cf-arrow svg{width:20px;height:20px}
+.cf-prev{left:8px}.cf-next{right:8px}
+.cf-cap{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 20px;min-height:250px}
+.cf-cap .sub{font-size:15px;color:var(--muted);margin:0}
+.cf-cap h3{font-size:clamp(28px,3.2vw,38px);line-height:1.15;margin:10px 0 0}
+.cf-cap h3 a{color:inherit;text-decoration:none}
+.cf-cap dl{width:100%;max-width:340px;margin:26px 0 0;font-size:15px}
+.cf-cap dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.cf-cap dt{color:var(--muted)}
+.cf-cap dd{margin:0;font-weight:600}
+.cf-cap .note{font-size:13px;color:var(--muted);margin:12px 0 0}
+.cf-cap.swap .sub,.cf-cap.swap h3{animation:cf-fade .35s ease}
+@keyframes cf-fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.cf-dots{display:flex;justify-content:center;gap:8px;margin-top:6px}
+.cf-dots button{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:var(--ink);opacity:.25;cursor:pointer}
+.cf-dots button[aria-current="true"]{opacity:1}
+.cf-dots button::after{content:"";display:block;margin:-10px}
+@media (max-width:600px){.cf{--cf-card:56vw}}
+
+/* приём */
+.pick .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;margin-top:44px;align-items:start}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:16px;width:100%;text-align:left;padding:18px 20px;background:transparent;color:var(--ink);border:1.5px solid var(--line);border-radius:14px;font:500 18px/1.25 "Fira Sans",sans-serif;cursor:pointer;transition:border-color .2s,background .2s}
+.opt:hover{border-color:#555}
+.opt[aria-pressed="true"]{border-color:var(--accent);background:rgba(214,32,44,.1)}
+.opt i{flex:none;width:34px;height:34px;border-radius:50%;border:1.5px solid #555;display:grid;place-items:center;font:700 15px/1 "Fira Sans",sans-serif;font-style:normal;color:var(--muted)}
+.opt[aria-pressed="true"] i{background:var(--accent);border-color:var(--accent);color:#fff}
+.panel{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:34px;min-height:420px;display:flex;flex-direction:column}
+.panel h3{font-size:clamp(30px,3.6vw,44px)}
+.panel p.sum{color:#c9c4bb;margin:12px 0 0}
+.panel ol{list-style:none;margin:26px 0;padding:0;counter-reset:s;display:grid;gap:0}
+.panel li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:12px;padding:14px 0;border-top:1px solid var(--line)}
+.panel li::before{content:counter(s);font:800 26px/1 "Fira Sans Extra Condensed",sans-serif;color:var(--accent2)}
+.panel .btn{margin-top:auto;align-self:flex-start}
+.panel small{display:block;color:var(--muted);margin-top:14px;font-size:13px}
+.panel.swap > *{animation:cf-fade .35s ease}
+
+/* обучение */
+.learn{padding:0 0 96px}
+.learn .box{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;border:1.5px solid var(--line);border-radius:18px;padding:32px 36px}
+.learn h3{font-size:clamp(30px,3.6vw,44px)}
+.learn p{margin:10px 0 0;color:#c9c4bb;max-width:60ch}
+
+/* отзывы */
+.reviews{background:var(--bg2);border-block:1px solid var(--line)}
+.rv{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:44px}
+.rv blockquote{margin:0;padding:26px;border:1px solid var(--line);border-radius:16px;background:var(--bg)}
+.rv p{margin:0 0 16px}
+.rv cite{font-style:normal;font-size:14px;color:var(--muted)}
+.rv cite b{color:var(--ink);font-weight:600}
+.who{margin-top:26px;color:var(--muted);font-size:15px}
+
+/* как найти */
+.find .grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin-top:44px}
+.find img{height:auto;border-radius:18px;border:1px solid var(--line);width:100%;aspect-ratio:1200/751;object-fit:cover}
+.find dl{margin:0 0 30px;font-size:17px}
+.find dl div{display:grid;grid-template-columns:130px 1fr;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.find dt{color:var(--muted)}
+.find dd{margin:0}
+.find dd a{text-decoration-color:var(--accent);text-underline-offset:3px}
+footer{padding:36px 0 110px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between}
+footer a{color:var(--muted)}
+
+.bar{display:none}
+
+@media (max-width:860px){
+  section{padding:68px 0}
+  .top nav{display:none}
+  .top .btn{margin-left:auto}
+  .hero{padding:32px 0 56px}
+  .hero .wrap,.pick .grid,.find .grid,.rv{grid-template-columns:1fr}
+  .hero .wrap{gap:32px}
+  .learn .box{grid-template-columns:1fr;padding:26px}
+  .panel{padding:26px;min-height:0}
+  .bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:400;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(13,13,13,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+  .bar .btn{justify-content:center;padding:0 12px}
+  .find dl div{grid-template-columns:100px 1fr}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Nomad 1466">
+      <svg viewBox="0 0 160 32" role="img" aria-label="NOMAD 1466"><text x="0" y="25" font-family="'Fira Sans Extra Condensed',sans-serif" font-weight="800" font-size="30" letter-spacing="1" fill="#f3efe8">NOMAD<tspan dx="9" fill="#d6202c">1466</tspan></text></svg>
+    </a>
+    <nav>
+      <a href="#raboty">Работы</a>
+      <a href="#pick">С чем придёте</a>
+      <a href="#otzyvy">Отзывы</a>
+      <a href="#find">Как найти</a>
+    </nav>
+    <a class="btn btn-red" href="https://wa.me/77067392205?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Nomad." target="_blank" rel="noopener">Записаться</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Астана · ул. Кордай 2</p>
+      <h1>Тату-студия <em>Nomad</em></h1>
+      <p class="lead">Мастера студии делают тату и пирсинг, а на стене в приёмной нарисован казахский орнамент. Запись по предварительной записи: в WhatsApp или в директ Instagram.</p>
+      <div class="cta">
+        <a class="btn btn-red" href="https://wa.me/77067392205?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Nomad." target="_blank" rel="noopener">Записаться в WhatsApp</a>
+        <a class="btn btn-line" href="https://www.instagram.com/nomad.1466/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+      <ul class="facts">
+        <li><b>5</b>оценка в 2ГИС</li>
+        <li><b>105</b>оценок, 86 отзывов</li>
+        <li><b>Kaspi</b>Red и Credit</li>
+      </ul>
+    </div>
+    <figure>
+      <img src="img/hero.webp" width="1200" height="751" alt="Приёмная Nomad: чёрный диван, стойка с полосами и стена с логотипом NOMAD 1466">
+      <figcaption>Приёмная студии, фото из 2ГИС</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="works" id="raboty">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Работы</p>
+      <h2>Что делают в студии</h2>
+      <p class="lead">Свежие работы мастеров из ленты студии. Листайте, тяните мышью или пальцем.</p>
+    </div>
+  </div>
+  <div class="cf" role="region" aria-roledescription="карусель" aria-label="Работы мастеров Nomad">
+    <div class="cf-frame" tabindex="0"><div class="cf-track"></div></div>
+    <button class="cf-arrow cf-prev" type="button" aria-label="Предыдущее фото"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12.5 4.5 7 10l5.5 5.5"/></svg></button>
+    <button class="cf-arrow cf-next" type="button" aria-label="Следующее фото"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7.5 4.5 13 10l-5.5 5.5"/></svg></button>
+  </div>
+  <div class="cf-cap" aria-live="polite">
+    <p class="sub"></p>
+    <h3><a href="#" target="_blank" rel="noopener"></a></h3>
+    <dl></dl>
+    <p class="note">Фото из Instagram студии (работы с отметкой @nomad.1466) и из 2ГИС</p>
+  </div>
+  <div class="cf-dots"></div>
+</section>
+
+<div class="zig" aria-hidden="true"></div>
+
+<section class="pick" id="pick">
+  <div class="wrap">
+    <p class="eyebrow">Как начать</p>
+    <h2>С чем вы придёте?</h2>
+    <p class="lead">Выберите, что у вас уже есть. Покажем, как пройдёт запись, и подготовим сообщение для WhatsApp.</p>
+    <div class="grid">
+      <div class="opts" id="opts"></div>
+      <div class="panel" id="panel" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="learn">
+  <div class="wrap">
+    <div class="box">
+      <div>
+        <h3>Обучение тату</h3>
+        <p>В студии есть курс для тех, кто хочет бить сам: семь дней практики, четыре модели для портфолио, тату-машинка в подарок (из прайса в 2ГИС). Цену и ближайший набор назовут в WhatsApp.</p>
+      </div>
+      <a class="btn btn-line" href="https://wa.me/77067392205?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%82%D0%B0%D1%82%D1%83.%20%D0%A1%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%20%D0%B8%20%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%3F" target="_blank" rel="noopener">Спросить про курс</a>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="otzyvy">
+  <div class="wrap">
+    <p class="eyebrow">Отзывы в 2ГИС</p>
+    <h2>Что пишут клиенты</h2>
+    <div class="rv">
+      <blockquote>
+        <p>Мур Мяу набивала тату по эскизу, который нарисовала сама. Для неё было важно, чтобы мастер повторил рисунок карандашом один в один, и у Александры это получилось.</p>
+        <cite><b>Мур Мяу</b>, 3 посещения</cite>
+      </blockquote>
+      <blockquote>
+        <p>Жан пришла на первую татуировку и сильно переживала. По её словам, мастер Настя всё объяснила, сеанс прошёл спокойно, а результат вышел таким, как она хотела.</p>
+        <cite><b>Жан</b>, мастер Настя</cite>
+      </blockquote>
+      <blockquote>
+        <p>Юля сделала первую тату 3 июня у Насти. Ей понравилось всё, от записи до результата, а на заживление ей отдельно что-то подарили.</p>
+        <cite><b>Юля</b>, мастер Настя</cite>
+      </blockquote>
+      <blockquote>
+        <p>Таир записался к Анастасии на тату на кисти. Говорит, сделали красиво и быстро, он был четыре раза, студии ставит 10 из 10.</p>
+        <cite><b>Таир Зубанов</b>, 4 посещения</cite>
+      </blockquote>
+    </div>
+    <p class="who">Чаще всего в отзывах называют мастеров Диану, Амину, Александру и Настю.</p>
+  </div>
+</section>
+
+<section class="find" id="find">
+  <div class="wrap">
+    <p class="eyebrow">Как найти</p>
+    <h2>Кордай, 2</h2>
+    <div class="grid">
+      <div>
+        <dl>
+          <div><dt>Адрес</dt><dd>Астана, ул. Кордай, 2, район Алматы (Юго-Восток)</dd></div>
+          <div><dt>Ориентир</dt><dd>Дом дружбы, около 400 м, 4 минуты</dd></div>
+          <div><dt>Парковка</dt><dd>Рядом, 40 мест, бесплатная</dd></div>
+          <div><dt>Часы</dt><dd>По предварительной записи, в 2ГИС отмечено «круглосуточно»</dd></div>
+          <div><dt>Оплата</dt><dd>Картой, наличными, через банк, по QR; Kaspi Red и Credit</dd></div>
+          <div><dt>Карта</dt><dd><a href="https://2gis.kz/astana/firm/70000001114896827" target="_blank" rel="noopener">Открыть в 2ГИС</a></dd></div>
+        </dl>
+        <a class="btn btn-red" href="https://wa.me/77067392205?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Nomad." target="_blank" rel="noopener">Записаться в WhatsApp</a>
+      </div>
+      <img src="img/hero.webp" width="1200" height="751" alt="Приёмная Nomad со стеной в казахском орнаменте" loading="lazy">
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Nomad · тату-студия, Астана, ул. Кордай 2</span>
+    <span><a href="https://www.instagram.com/nomad.1466/" target="_blank" rel="noopener">@nomad.1466</a> · WhatsApp +7 706 739-22-05</span>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn btn-red" href="https://wa.me/77067392205?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Nomad." target="_blank" rel="noopener">Записаться</a>
+  <a class="btn btn-line" href="https://www.instagram.com/nomad.1466/" target="_blank" rel="noopener">Instagram</a>
+</div>
+
+<script>
+(function(){
+  var WA='https://wa.me/77067392205?text=';
+  function wa(t){return WA+encodeURIComponent(t);}
+  var NOTE='Запись и цену подтвердит администратор.';
+  function meta(style,master){return [['Стиль',style],['Мастер',master],['Запись','WhatsApp или директ']];}
+  function H(name){return {title:'Хочу похожую работу', href:wa('Здравствуйте! Хочу записаться в Nomad. Понравилась работа: '+name+'.')};}
+  var S=[
+    {src:'img/cf/1.webp',alt:'Чёрный цветочный рисунок на плече на фоне казахского орнамента',sub:'Цветы на плече, а за спиной орнамент студии',n:'цветы на плече',m:meta('Графика, цветы','@awi.tattoo')},
+    {src:'img/cf/2.webp',alt:'Роза ветров тонкой линией на предплечье',sub:'Роза ветров тонкой линией',n:'роза ветров',m:meta('Тонкая линия','@awi.tattoo')},
+    {src:'img/cf/3.webp',alt:'Цветы и текст вдоль предплечья',sub:'Цветы и строки текста вдоль руки',n:'цветы с текстом по руке',m:meta('Графика, шрифт','@ka3.ink')},
+    {src:'img/cf/4.webp',alt:'Чёрные колючие браслеты на запястьях',sub:'Колючие браслеты на запястьях',n:'колючие браслеты',m:meta('Блэкворк','@kryuc.ttt')},
+    {src:'img/cf/5.webp',alt:'Цветная лоза с плеча на предплечье',sub:'Цветная лоза с плеча на предплечье',n:'цветная лоза',m:meta('Орнамент, цвет','@ka3.ink')},
+    {src:'img/cf/6.webp',alt:'Графика с девушкой и змеёй на запястье',sub:'Девушка со змеёй на запястье',n:'графика на запястье',m:meta('Графика','@atelova.tattoo')},
+    {src:'img/cf/7.webp',alt:'Лилии и иероглифы вдоль предплечья',sub:'Лилии и иероглифы по предплечью',n:'лилии и иероглифы',m:meta('Реализм, надписи','@dzuititattoo')},
+    {src:'img/cf/8.webp',alt:'Красные розы с чёрными листьями на плече',sub:'Красные розы на плече: контур и цвет',n:'красные розы',m:[['Стиль','Цветы, контур и цвет'],['Мастер','не указан'],['Запись','WhatsApp или директ']]},
+    {src:'img/cf/9.webp',alt:'Стена приёмной с логотипом NOMAD 1466 и узором',sub:'Приёмная: стена с логотипом и казахским орнаментом',n:'приёмная',m:[['Что на фото','Приёмная'],['Адрес','ул. Кордай, 2'],['Запись','WhatsApp или директ']],t:'Записаться на консультацию'}
+  ];
+  S.forEach(function(s){ s.h={title:s.t||'Хочу похожую работу', href:wa(s.t?'Здравствуйте! Хочу записаться в Nomad.':'Здравствуйте! Хочу записаться в Nomad. Понравилась работа: '+s.n+'.'), meta:s.m}; });
+  var SLIDES=S;
+  var ROTATE=44, DEPTH=0.6, PERSPECTIVE=3, FALLOFF=0.56, FADE=0.1, GAP=0.05, LOOP=true;
+
+  var count = SLIDES.length;
+  var root = document.querySelector('.cf'), frame = root.querySelector('.cf-frame'), track = root.querySelector('.cf-track');
+  var cap = document.querySelector('.cf-cap'), sub = cap.querySelector('.sub'), ttl = cap.querySelector('h3 a'), dl = cap.querySelector('dl');
+  var dotsBox = document.querySelector('.cf-dots');
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cards = [], dots = [];
+  SLIDES.forEach(function(s, i){
+    var c = document.createElement('div');
+    c.className = 'cf-card'; c.setAttribute('role','group'); c.setAttribute('aria-roledescription','слайд'); c.setAttribute('aria-label', (i+1)+' из '+count);
+    var img = new Image(); img.src = s.src; img.alt = s.alt; img.draggable = false; img.width = 560; img.height = 560;
+    if (i > 2 && i < count-2) img.loading = 'lazy';
+    c.appendChild(img); track.appendChild(c); cards.push(c);
+    var d = document.createElement('button'); d.type = 'button'; d.setAttribute('aria-label','Фото '+(i+1));
+    d.addEventListener('click', function(){ goTo(i); }); dotsBox.appendChild(d); dots.push(d);
+  });
+  var pos = 0, target = 0, width = 0, raf = null, drag = null, selected = -1;
+  function indexAt(p){ return ((Math.round(p) % count) + count) % count; }
+  function paint(){
+    if (!width) return;
+    var pitch = width * (1 + GAP);
+    cards.forEach(function(card, index){
+      var offset = index - pos;
+      if (LOOP){ offset = ((offset % count) + count) % count; if (offset > count/2) offset -= count; }
+      var dist = Math.abs(offset), ramp = Math.pow(dist, FALLOFF);
+      var tilt = Math.min(ROTATE * ramp, 82) * Math.sign(offset);
+      card.style.transform = 'translateX(calc(-50% + ' + (offset*pitch) + 'px)) translateZ(' + (-DEPTH*width*ramp) + 'px) rotateY(' + (-tilt) + 'deg)';
+      var edge = LOOP ? Math.min(1, Math.max(0, count/2 - dist)) : 1;
+      card.style.opacity = String(Math.max(0, 1 - FADE*dist) * edge);
+      card.style.zIndex = String(100 - Math.round(dist));
+    });
+  }
+  function select(i){
+    if (i === selected) return;
+    selected = i; var s = SLIDES[i];
+    sub.textContent = s.sub; ttl.textContent = s.h.title; ttl.href = s.h.href;
+    dl.innerHTML = s.h.meta.map(function(r){ return '<div><dt>'+r[0]+'</dt><dd>'+r[1]+'</dd></div>'; }).join('');
+    cap.classList.remove('swap'); void cap.offsetWidth; cap.classList.add('swap');
+    dots.forEach(function(d, k){ d.setAttribute('aria-current', k === i ? 'true' : 'false'); });
+  }
+  function settle(t){
+    if (raf !== null) cancelAnimationFrame(raf);
+    target = t; select(indexAt(t));
+    if (reduce){ pos = t; paint(); raf = null; return; }
+    var step = function(){
+      var rem = target - pos;
+      if (Math.abs(rem) < 0.0004){ pos = target; paint(); raf = null; return; }
+      pos += rem * 0.16; paint(); raf = requestAnimationFrame(step);
+    };
+    raf = requestAnimationFrame(step);
+  }
+  function clamp(p){ return LOOP ? p : Math.max(0, Math.min(count-1, p)); }
+  function goTo(i){ settle(clamp(LOOP ? i + Math.round((target - i)/count)*count : i)); }
+  function nudge(by){ settle(clamp(Math.round(target) + by)); }
+  frame.addEventListener('pointerdown', function(e){
+    if (raf !== null){ cancelAnimationFrame(raf); raf = null; }
+    frame.setPointerCapture(e.pointerId); target = pos;
+    drag = {id:e.pointerId, x:e.clientX, pos:pos, v:0, t:performance.now()};
+  });
+  frame.addEventListener('pointermove', function(e){
+    if (!drag || drag.id !== e.pointerId) return;
+    var pitch = width * (1 + GAP); if (!pitch) return;
+    var now = performance.now(), prev = pos;
+    pos = clamp(drag.pos - (e.clientX - drag.x)/pitch);
+    drag.v = ((pos - prev) / Math.max(now - drag.t, 1)) * 1000; drag.t = now;
+    select(indexAt(pos)); paint();
+  });
+  function endDrag(e){
+    if (!drag || drag.id !== e.pointerId) return;
+    var v = drag.v; drag = null;
+    settle(clamp(Math.round(pos + Math.max(-2, Math.min(2, v * 0.18)))));
+  }
+  frame.addEventListener('pointerup', endDrag);
+  frame.addEventListener('pointercancel', endDrag);
+  frame.addEventListener('keydown', function(e){
+    if (e.key === 'ArrowLeft'){ e.preventDefault(); nudge(-1); }
+    else if (e.key === 'ArrowRight'){ e.preventDefault(); nudge(1); }
+  });
+  root.querySelector('.cf-prev').addEventListener('click', function(){ nudge(-1); });
+  root.querySelector('.cf-next').addEventListener('click', function(){ nudge(1); });
+  function measure(){ width = cards[0].offsetWidth; frame.style.perspective = (width * PERSPECTIVE) + 'px'; paint(); }
+  new ResizeObserver(measure).observe(frame);
+  measure(); select(0);
+
+  /* приём «С чем вы придёте?» */
+  var OPTS=[
+    {k:'У меня есть эскиз',h:'Свой эскиз',
+     sum:'В отзывах пишут, что мастера переносят рисунок так, как он нарисован, и спокойно относятся к выбору эскиза.',
+     steps:['Пришлите рисунок в WhatsApp или директ и скажите, на каком месте хотите.','Мастер посмотрит, подскажет размер и что стоит поправить, чтобы линии держались на коже.','Согласуете время сеанса. Администратор назовёт цену.'],
+     msg:'Здравствуйте! Хочу записаться в Nomad. У меня есть свой эскиз, пришлю его сюда. Место на теле: '},
+    {k:'Есть картинка-пример',h:'Референс',
+     sum:'У студии в Instagram есть раздел «Эскизы», мастера готовят рисунок под вас.',
+     steps:['Пришлите картинку, которая нравится, и скажите, что в ней важно.','Мастер предложит эскиз под ваше место на теле. Правки можно обсудить до сеанса.','Когда эскиз устроит, выбираете день.'],
+     msg:'Здравствуйте! Хочу записаться в Nomad. Есть картинка-пример, хочу сделать похожее, но под своё место. Пришлю референс сюда.'},
+    {k:'Есть идея, рисунка нет',h:'Идея словами',
+     sum:'Если рисунка нет, расскажите идею. Подбор мастера и эскиз начнутся с разговора.',
+     steps:['Напишите, что хотите изобразить, где и какого размера примерно.','Вам подскажут, какой мастер ближе к такому стилю, на примерах из работ студии.','Мастер нарисует эскиз, дальше как обычно: правки, день, сеанс.'],
+     msg:'Здравствуйте! Хочу записаться в Nomad. Рисунка пока нет, есть идея: '},
+    {k:'Хочу перекрыть старую',h:'Перекрытие',
+     sum:'Перекрытие мастера обсуждают заранее: нужно посмотреть, что уже набито.',
+     steps:['Пришлите фото старой тату при хорошем свете и скажите, что хотите получить.','Мастер оценит, что можно перекрыть, и предложит варианты.','Сеанс назначат после этого разговора, цену назовёт администратор.'],
+     msg:'Здравствуйте! Хочу записаться в Nomad на перекрытие старой тату. Пришлю фото и идею.'},
+    {k:'Это будет моя первая',h:'Первая тату',
+     sum:'В отзывах несколько человек пишут, что пришли на первую тату, волновались, и сеанс прошёл спокойно.',
+     steps:['Напишите, что хотите набить и где. Можно спросить обо всём, что тревожит.','Выберете мастера и эскиз. Скидка на первое посещение есть, размер уточнит администратор.','После сеанса, судя по отзывам, дают что-то для заживления.'],
+     msg:'Здравствуйте! Хочу записаться в Nomad, это будет моя первая тату. Подскажите, как лучше начать.'}
+  ];
+  var optsBox=document.getElementById('opts'), panel=document.getElementById('panel'), btns=[];
+  OPTS.forEach(function(o,i){
+    var b=document.createElement('button'); b.type='button'; b.className='opt'; b.setAttribute('aria-pressed','false');
+    b.innerHTML='<i>'+(i+1)+'</i><span>'+o.k+'</span>'; b.addEventListener('click',function(){show(i);}); optsBox.appendChild(b); btns.push(b);
+  });
+  function show(i){
+    var o=OPTS[i];
+    btns.forEach(function(b,k){b.setAttribute('aria-pressed',k===i?'true':'false');});
+    panel.innerHTML='<h3>'+o.h+'</h3><p class="sum">'+o.sum+'</p><ol>'+o.steps.map(function(s){return '<li>'+s+'</li>';}).join('')+'</ol><a class="btn btn-red" target="_blank" rel="noopener" href="'+wa(o.msg)+'">Написать в WhatsApp</a><small>В сообщении будет готовый текст, его можно поправить.</small>';
+    panel.classList.remove('swap'); void panel.offsetWidth; panel.classList.add('swap');
+  }
+  show(0);
+})();
+</script>
+</body>
+</html>
